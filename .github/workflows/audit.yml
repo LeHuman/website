@@ -18,3 +18,5 @@ jobs:
         uses: rustsec/audit-check@v2
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
+          # Transitive only: octocrab and savefile depend on chrono
+          ignore: RUSTSEC-2026-0543
